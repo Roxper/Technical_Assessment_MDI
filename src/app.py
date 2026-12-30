@@ -9,7 +9,7 @@ from src.metricas import CalculadoraMetricas
 from src.reportes import ReporteConsola
 
 app = Flask(__name__)
-#app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024  # 16 MB máx.
+app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024  # 16 MB máx.
 
 TIPOS_PERMITIDOS = {".csv", ".json"}
 
