@@ -95,9 +95,9 @@ def render_page(
   <script>
     const fileInput = document.getElementById("file-input");
     const fileName = document.getElementById("file-name");
-    fileInput.addEventListener("change", () => {
+    fileInput.addEventListener("change", () => {{
       fileName.textContent = fileInput.files.length ? fileInput.files[0].name : "No file selected";
-    });
+    }});
   </script>
 
   {result_html}

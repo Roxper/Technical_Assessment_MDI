@@ -45,7 +45,7 @@ class DefinirCarga:
     #* Selecciona el cargador adecuado según la extensión del archivo.
 
     @staticmethod
-    def create(path: str | Path) -> CargaBase:
+    def crear(path: str | Path) -> CargaBase:
         tipo = Path(path).suffix.lower()
         if tipo == ".csv":
             return CargaCSV(path)
