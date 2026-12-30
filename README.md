@@ -4,7 +4,7 @@ Descripción del problema
 - Una linea de producción genera registros de operación. Se requiere desarrollar un programa que procese los registros y reporte las metricas de producción.
 
 Arquitectura de la solución
-El proyecto sigue un diseño orientado a objetos (POO) separado por responsabilidades, con nombres internos en español y etiquetas/salidas de reporte en inglés:
+El proyecto sigue un diseño orientado a objetos (POO) separado por responsabilidades, con nombres internos en español y salidas de reporte en inglés:
 - src/modelos.py: Define las estructuras de datos (FiltrarRegistro y MetricasProduccion) y la serialización a diccionario (to_dict()).
 - src/cargas.py: Implementa la carga de archivos (CargaBase, CargaCSV, CargaJSON, DefinirCarga), y normaliza los encabezados.
 - src/filtrar.py: FiltrarDatos valida tipos, detecta nulos, marca incidencias de calidad (issues y has_error) y aplica reglas de validación con un valor por defecto de temperatura máxima válida de 50 °C (configurable únicamente al instanciar la clase en código, sin interfaz externa) y tratamiento de estatus Rejected.
