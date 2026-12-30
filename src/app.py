@@ -1,6 +1,6 @@
 from flask import Flask
 
-main = Flask(__name__)
+app = Flask(__name__)
 
 PAGINA_ENTRADA = """<!doctype html>
 <meta charset="utf-8">
@@ -10,10 +10,10 @@ PAGINA_ENTRADA = """<!doctype html>
 <p><button>Generate Report</button></p>
 """
 
-@main.get("/")
+@app.get("/")
 def inicio():
     return PAGINA_ENTRADA
 
 
 if __name__ == "__main__":
-    main.run(port=8000)
+    app.run(port=8000)
