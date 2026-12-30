@@ -10,7 +10,7 @@ class FiltrarDatos:
 
     def __init__(
         self,
-        temperatura_max_valida: float = 120.0,
+        temperatura_max_valida: float = 50.0,
         contar_rechazados_como_error: bool = False,
     ) -> None:
         self.temperatura_max_valida = temperatura_max_valida
